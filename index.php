@@ -52,7 +52,7 @@ $APPLICATION->SetPageProperty("title", "Индекс массы тела — р�
         <section class="bmi-results">
             <div class="bmi-results-header">
                 <h2 class="bmi-results-title">Ваши результаты</h2>
-                <img class="bmi-brand-logo" src="/local/templates/pro-iron/img/logo.png" alt="PROIRON">
+                <img class="bmi-brand-logo" src="https://proiron.ru/local/templates/pro-iron/img/logo.png" alt="PROIRON">
             </div>
             <div class="bmi-results-card">
                 <div class="bmi-results-main">
@@ -158,20 +158,20 @@ $APPLICATION->SetPageProperty("title", "Индекс массы тела — р�
             <div class="bmi-bottom-large-container">
                 <h2 class="bmi-bottom-large-title">Для чего нужен расчет ИМТ</h2>
                 <p class="bmi-bottom-large-text">Калькулятор индекса массы тела позволяет:</p>
-                <img class="bmi-bottom-large-image" src="/local/templates/pro-iron/img/bmi_pic1.png" alt="BMI illustration">
+                <img class="bmi-bottom-large-image" src="https://proiron.ru/local/templates/pro-iron/img/bmi_pic1.png" alt="BMI illustration">
                 <h3 class="bmi-bottom-large-item-title">Определить норму веса для конкретного роста</h3>
-                <img class="bmi-bottom-large-image bmi-bottom-large-image--second" src="/local/templates/pro-iron/img/bmi_pic2.png" alt="BMI illustration">
+                <img class="bmi-bottom-large-image bmi-bottom-large-image--second" src="https://proiron.ru/local/templates/pro-iron/img/bmi_pic2.png" alt="BMI illustration">
                 <h3 class="bmi-bottom-large-item-title bmi-bottom-large-item-title--second">Оценить наличие дефицита или избытка массы тела</h3>
-                <img class="bmi-bottom-large-image bmi-bottom-large-image--third" src="/local/templates/pro-iron/img/bmi_pic3.png" alt="BMI illustration">
+                <img class="bmi-bottom-large-image bmi-bottom-large-image--third" src="https://proiron.ru/local/templates/pro-iron/img/bmi_pic3.png" alt="BMI illustration">
                 <h3 class="bmi-bottom-large-item-title bmi-bottom-large-item-title--third">Выявить риск развития заболеваний, связанных<br>с ожирением</h3>
-                <img class="bmi-bottom-large-image bmi-bottom-large-image--fourth" src="/local/templates/pro-iron/img/bmi_pic4.png" alt="BMI illustration">
+                <img class="bmi-bottom-large-image bmi-bottom-large-image--fourth" src="https://proiron.ru/local/templates/pro-iron/img/bmi_pic4.png" alt="BMI illustration">
                 <h3 class="bmi-bottom-large-item-title bmi-bottom-large-item-title--fourth">Контролировать динамику веса при похудении или наборе массы</h3>
-                <img class="bmi-bottom-large-image bmi-bottom-large-image--fifth" src="/local/templates/pro-iron/img/bmi_pic5.png" alt="BMI illustration">
+                <img class="bmi-bottom-large-image bmi-bottom-large-image--fifth" src="https://proiron.ru/local/templates/pro-iron/img/bmi_pic5.png" alt="BMI illustration">
                 <h3 class="bmi-bottom-large-item-title bmi-bottom-large-item-title--fifth">Оценить эффективность питания и тренировок</h3>
-                <img class="bmi-bottom-large-image bmi-bottom-large-image--sixth" src="/local/templates/pro-iron/img/bmi_pic6.png" alt="BMI illustration">
+                <img class="bmi-bottom-large-image bmi-bottom-large-image--sixth" src="https://proiron.ru/local/templates/pro-iron/img/bmi_pic6.png" alt="BMI illustration">
                 <h3 class="bmi-bottom-large-item-title bmi-bottom-large-item-title--sixth">Сформировать более осознанный подход к здоровому<br>образу жизни</h3>
                 <div class="bmi-bottom-large-banner"></div>
-                <img class="bmi-bottom-large-plus" src="/local/templates/pro-iron/img/bmi_plus.png" alt="">
+                <img class="bmi-bottom-large-plus" src="https://proiron.ru/local/templates/pro-iron/img/bmi_plus.png" alt="">
                 <a class="bmi-bottom-large-cta" href="#bmi-results">Расчитать  ИМТ</a>
                 <h3 class="bmi-bottom-large-banner-text">ИМТ часто используется как отправная точка при составлении программ коррекции веса, планов тренировок и рекомендаций по питанию</h3>
             </div>
@@ -184,12 +184,12 @@ $APPLICATION->SetPageProperty("title", "Индекс массы тела — р�
                     Нормальные значения индекса массы тела для взрослых мужчин и женщин <span class="bmi-accent">не различаются,</span> так как расчет <span class="bmi-accent">основан на универсальной формуле.</span>
                 </p>
                 <div class="bmi-bottom-final-banner"></div>
-                <img class="bmi-bottom-final-plus" src="/local/templates/pro-iron/img/bmi_plus.png" alt="">
+                <img class="bmi-bottom-final-plus" src="https://proiron.ru/local/templates/pro-iron/img/bmi_plus.png" alt="">
                 <h3 class="bmi-bottom-final-banner-text">Однако интерпретация результата должна учитывать физиологические особенности, уровень физической активности и состав тела</h3>
                 <h3 class="bmi-bottom-final-subtitle">Согласно классификации ВОЗ, норма ИМТ для мужчин и женщин находится в диапазоне:</h3>
                 <h3 class="bmi-bottom-final-range">18,5 – 24,9</h3>
                 <div class="bmi-bottom-final-range-box"></div>
-                <img class="bmi-bottom-final-ok" src="/local/templates/pro-iron/img/bmi_ok.png" alt="">
+                <img class="bmi-bottom-final-ok" src="https://proiron.ru/local/templates/pro-iron/img/bmi_ok.png" alt="">
                 <h4 class="bmi-bottom-final-range-label">Нормальный ИМТ</h4>
             </div>
         </section>
@@ -233,9 +233,9 @@ $APPLICATION->SetPageProperty("title", "Индекс массы тела — р�
                 <div class="bmi-bottom-extra-large-card"></div>
                 <div class="bmi-bottom-extra-large-card bmi-bottom-extra-large-card--second"></div>
                 <div class="bmi-bottom-extra-large-card bmi-bottom-extra-large-card--third"></div>
-                <img class="bmi-bottom-extra-large-icon" src="/local/templates/pro-iron/img/double_ok_bmi.png" alt="">
-                <img class="bmi-bottom-extra-large-icon bmi-bottom-extra-large-icon--second" src="/local/templates/pro-iron/img/double_ok_bmi.png" alt="">
-                <img class="bmi-bottom-extra-large-icon bmi-bottom-extra-large-icon--third" src="/local/templates/pro-iron/img/double_ok_bmi.png" alt="">
+                <img class="bmi-bottom-extra-large-icon" src="https://proiron.ru/local/templates/pro-iron/img/double_ok_bmi.png" alt="">
+                <img class="bmi-bottom-extra-large-icon bmi-bottom-extra-large-icon--second" src="https://proiron.ru/local/templates/pro-iron/img/double_ok_bmi.png" alt="">
+                <img class="bmi-bottom-extra-large-icon bmi-bottom-extra-large-icon--third" src="https://proiron.ru/local/templates/pro-iron/img/double_ok_bmi.png" alt="">
                 <h3 class="bmi-bottom-extra-large-item-title">Объем талии</h3>
                 <h3 class="bmi-bottom-extra-large-item-title bmi-bottom-extra-large-item-title--second">Уровень физической активности</h3>
                 <h3 class="bmi-bottom-extra-large-item-title bmi-bottom-extra-large-item-title--third">Процент жировой массы</h3>
@@ -262,10 +262,10 @@ $APPLICATION->SetPageProperty("title", "Индекс массы тела — р�
             <div class="bmi-bottom-tall-container">
                 <h2 class="bmi-bottom-tall-title">Кому особенно полезен калькулятор ИМТ</h2>
                 <h3 class="bmi-bottom-tall-subtitle">Расчет индекса массы тела будет полезен:</h3>
-                <img class="bmi-bottom-tall-image" src="/local/templates/pro-iron/img/bmi_pic_bottom_1.png" alt="">
-                <img class="bmi-bottom-tall-image bmi-bottom-tall-image--second" src="/local/templates/pro-iron/img/bmi_pic_bottom_2.png" alt="">
-                <img class="bmi-bottom-tall-image bmi-bottom-tall-image--third" src="/local/templates/pro-iron/img/bmi_pic_bottom_3.png" alt="">
-                <img class="bmi-bottom-tall-image bmi-bottom-tall-image--fourth" src="/local/templates/pro-iron/img/bmi_pic_bottom_4.png" alt="">
+                <img class="bmi-bottom-tall-image" src="https://proiron.ru/local/templates/pro-iron/img/bmi_pic_bottom_1.png" alt="">
+                <img class="bmi-bottom-tall-image bmi-bottom-tall-image--second" src="https://proiron.ru/local/templates/pro-iron/img/bmi_pic_bottom_2.png" alt="">
+                <img class="bmi-bottom-tall-image bmi-bottom-tall-image--third" src="https://proiron.ru/local/templates/pro-iron/img/bmi_pic_bottom_3.png" alt="">
+                <img class="bmi-bottom-tall-image bmi-bottom-tall-image--fourth" src="https://proiron.ru/local/templates/pro-iron/img/bmi_pic_bottom_4.png" alt="">
 
     <div class="bmi-bottom-tall-overlay"></div>
     <h3 class="bmi-bottom-tall-item-title bmi-bottom-tall-item-title--first">
@@ -454,7 +454,7 @@ $APPLICATION->SetPageProperty("title", "Индекс массы тела — р�
     }
 
     icons.forEach((icon) => {
-      icon.src = `/local/templates/pro-iron/img/${iconName}.svg`;
+      icon.src = `https://proiron.ru/local/templates/pro-iron/img/${iconName}.svg`;
       icon.classList.remove("bmi-status-icon--hidden");
     });
   };
