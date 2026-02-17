@@ -1,0 +1,1220 @@
+.bmi-page {
+  --bmi-accent: #ed4b00;
+  --bmi-soft: #feeee9;
+  --bmi-dark: #002d68;
+  --bmi-text: #333333;
+  --bmi-muted: rgba(51, 51, 51, 0.55);
+  --bmi-blue: #e9f2fa;
+  --bmi-green: #e7f6e1;
+  --bmi-yellow: #fef1d8;
+  --bmi-red: #fde4dd;
+  background: #ffffff;
+  padding: 0;
+  font-family: "Inter", "Arial", sans-serif;
+  color: var(--bmi-text);
+}
+
+.bmi-page .top_container {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-top: 40px;
+  padding-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bmi-layout {
+  display: grid;
+  grid-template-columns: 660px 320px;
+  column-gap: 20px;
+  align-items: start;
+  width: 1000px;
+}
+
+.bmi-hero h1 {
+  margin: 0 0 12px;
+  font-size: 38px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  width: 652px;
+  height: 46px;
+}
+
+.bmi-hero p {
+  margin: 0 0 26px;
+  font-size: 15.8333px;
+  line-height: 1.6;
+  letter-spacing: -0.03em;
+  font-weight: 400;
+  width: 592px;
+  height: 50px;
+}
+
+.bmi-form-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bmi-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bmi-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 320px);
+  gap: 20px;
+}
+
+.bmi-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bmi-label {
+  font-weight: 500;
+  font-size: 19.7917px;
+  letter-spacing: -0.59px;
+  line-height: 1.21;
+  width: 35px;
+  height: 24px;
+  text-align: center;
+}
+
+.bmi-label--height {
+  width: 45px;
+}
+
+.bmi-input-pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 53px;
+  background: #f5f5f5;
+  border-radius: 31.667px;
+  padding: 0 16px;
+  box-sizing: border-box;
+}
+
+.bmi-input-pill--error {
+  border: 1px solid var(--bmi-accent);
+}
+
+.bmi-input-pill input {
+  border: none;
+  background: transparent;
+  text-align: center;
+  font-weight: 500;
+  font-size: 15.04px;
+  letter-spacing: -0.45px;
+  color: var(--bmi-text);
+  outline: none;
+  width: 100%;
+}
+
+.bmi-input-pill input::placeholder {
+  color: #9f9f9f;
+  opacity: 1;
+}
+
+.bmi-btn {
+  height: 62px;
+  width: 660px;
+  background: var(--bmi-dark);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 15.04px;
+  border-radius: 7.917px;
+  border: none;
+  cursor: pointer;
+  letter-spacing: -0.3px;
+  line-height: 1.4;
+}
+
+.bmi-btn:hover {
+  background: #08264d;
+}
+
+.bmi-info-card {
+  background: var(--bmi-soft);
+  border-radius: 10px;
+  padding: 20px 18px 22px;
+  box-sizing: border-box;
+  width: 320px;
+  height: 301px;
+}
+
+.bmi-info-card h2 {
+  margin: 8px 0 12px;
+  font-weight: 600;
+  font-size: 20.14px;
+  line-height: 1.21;
+  letter-spacing: -0.6px;
+}
+
+.bmi-brand-logo {
+  width: 142px;
+  height: 27px;
+  object-fit: contain;
+  display: block;
+  flex: 0 0 auto;
+}
+
+.bmi-info-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 15.04px;
+  line-height: 1.21;
+  letter-spacing: -0.45px;
+}
+
+.bmi-info-list li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.bmi-info-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--bmi-accent);
+}
+
+.bmi-results {
+  margin-top: 40px;
+  background: var(--bmi-soft);
+  border-radius: 10px;
+  padding: 20px;
+  width: 1000px;
+  height: 590px;
+}
+
+.bmi-results-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.bmi-results-title {
+  margin: 0;
+  font-size: 19.79px;
+  font-weight: 600;
+  letter-spacing: -0.59px;
+}
+
+.bmi-results-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.bmi-results-main {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.bmi-results-label {
+  font-weight: 500;
+  font-size: 19.79px;
+  letter-spacing: -0.59px;
+}
+
+.bmi-results-value {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 46px;
+  color: var(--bmi-accent);
+  font-weight: 600;
+  letter-spacing: -1.38px;
+  line-height: 0.97;
+}
+
+.bmi-status-text {
+  font-size: 15.83px;
+  color: var(--bmi-muted);
+  letter-spacing: -0.16px;
+  line-height: 1.23;
+}
+
+.bmi-alert-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+.bmi-status-icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.bmi-status-icon--hidden {
+  display: none;
+}
+
+.bmi-results-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--bmi-muted);
+  font-size: 15.83px;
+  letter-spacing: -0.16px;
+  line-height: 1.23;
+}
+
+.bmi-results-note.is-hidden {
+  display: none;
+}
+
+.bmi-results-table {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bmi-table-head {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  align-items: center;
+  background: var(--bmi-accent);
+  color: #ffffff;
+  border-radius: 5px;
+  height: 47px;
+  padding: 0 20px;
+  font-weight: 500;
+  font-size: 15.31px;
+  letter-spacing: -0.45px;
+}
+
+.bmi-table-row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  align-items: center;
+  border-radius: 5px;
+  height: 35px;
+  padding: 0 20px;
+  font-size: 15.31px;
+  letter-spacing: -0.45px;
+  color: var(--bmi-text);
+}
+
+.bmi-row-blue {
+  background: var(--bmi-blue);
+}
+
+.bmi-row-green {
+  background: var(--bmi-green);
+}
+
+.bmi-row-yellow {
+  background: var(--bmi-yellow);
+}
+
+.bmi-row-red {
+  background: var(--bmi-red);
+}
+
+.bmi-tools {
+  margin-top: 30px;
+}
+
+.bmi-bottom {
+  margin-top: 40px;
+}
+
+.bmi-bottom-container {
+  position: relative;
+  width: 1160px;
+  height: 429px;
+  max-width: 100%;
+}
+
+.bmi-bottom-title {
+  position: absolute;
+  top: 60px;
+  left: 80px;
+  width: 612.222px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 30.611px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.918px;
+  margin: 0;
+}
+
+.bmi-bottom-text {
+  position: absolute;
+  top: 155px;
+  left: 80px;
+  width: 1000px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 13.694px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 121%;
+  letter-spacing: -0.411px;
+  margin: 0;
+}
+
+.bmi-bottom-text .bmi-accent {
+  color: var(--bmi-accent);
+}
+
+.bmi-bottom-button {
+  position: absolute;
+  top: 314px;
+  left: 80px;
+  display: flex;
+  width: 1031.111px;
+  height: 54.778px;
+  padding: 12.889px 92.639px;
+  justify-content: center;
+  align-items: center;
+  gap: 8.056px;
+  border-radius: 6.489px;
+  background: #002d68;
+  border: none;
+  color: #ffffff;
+  text-align: center;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 15.306px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 140%;
+  letter-spacing: -0.306px;
+  cursor: pointer;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+.bmi-bottom-extra-container {
+  position: relative;
+  width: 1160px;
+  height: 328px;
+  max-width: 100%;
+}
+
+.bmi-bottom-extra-title {
+  position: absolute;
+  top: 60px;
+  left: 80px;
+  width: 612.222px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 30.611px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.918px;
+  margin: 0;
+}
+
+.bmi-bottom-extra-text {
+  position: absolute;
+  top: 107px;
+  left: 80px;
+  width: 329px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 13.694px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 121%;
+  letter-spacing: -0.411px;
+  margin: 0;
+}
+
+.bmi-bottom-extra-text .bmi-accent {
+  color: var(--bmi-accent);
+}
+
+.bmi-bottom-extra-box {
+  position: absolute;
+  top: 144px;
+  left: 80px;
+  display: flex;
+  width: 1030.306px;
+  height: 69.278px;
+  padding: 16.111px 344.778px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 52.361px;
+  border-radius: 8.056px;
+  background: var(--1, #feeee9);
+  box-sizing: border-box;
+}
+
+.bmi-bottom-extra-formula {
+  position: absolute;
+  top: 160px;
+  left: 472px;
+  color: #ed4b00;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 30.611px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.918px;
+}
+
+.bmi-bottom-extra-formula-text {
+  position: absolute;
+  top: 170px;
+  left: 567px;
+  color: #ed4b00;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 16.223px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.487px;
+}
+
+.bmi-bottom-extra-note {
+  position: absolute;
+  top: 234px;
+  left: 80px;
+  width: 994.861px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 13.694px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 121%;
+  letter-spacing: -0.411px;
+  margin: 0;
+}
+
+.bmi-bottom-extra-note .bmi-accent {
+  color: var(--bmi-accent);
+}
+
+.bmi-bottom-large-container {
+  position: relative;
+  width: 1160px;
+  height: 884px;
+  max-width: 100%;
+}
+
+.bmi-bottom-large-title {
+  position: absolute;
+  top: 60px;
+  left: 80px;
+  width: 420px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 30.611px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.918px;
+  margin: 0;
+}
+
+.bmi-bottom-large-text {
+  position: absolute;
+  top: 107px;
+  left: 80px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 13.694px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 121%;
+  letter-spacing: -0.411px;
+  margin: 0;
+}
+
+.bmi-bottom-large-image {
+  position: absolute;
+  top: 144px;
+  left: 80px;
+  display: block;
+}
+
+.bmi-bottom-large-image--second {
+  left: 420px;
+}
+
+.bmi-bottom-large-image--third {
+  left: 760px;
+}
+
+.bmi-bottom-large-image--fourth {
+  top: 396px;
+  left: 80px;
+}
+
+.bmi-bottom-large-image--fifth {
+  top: 396px;
+  left: 420px;
+}
+
+.bmi-bottom-large-image--sixth {
+  top: 396px;
+  left: 760px;
+}
+
+.bmi-bottom-large-item-title {
+  position: absolute;
+  top: 164px;
+  left: 100px;
+  width: 199.778px;
+  color: #333;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 16.223px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.487px;
+  margin: 0;
+}
+
+.bmi-bottom-large-item-title--second {
+  left: 436px;
+  width: 238.444px;
+}
+
+.bmi-bottom-large-item-title--third {
+  left: 780px;
+  width: 270px;
+}
+
+.bmi-bottom-large-item-title--fourth {
+  top: 416px;
+  left: 100px;
+  width: 221px;
+}
+
+.bmi-bottom-large-item-title--fifth {
+  top: 416px;
+  left: 436px;
+  width: 238.444px;
+}
+
+.bmi-bottom-large-item-title--sixth {
+  top: 416px;
+  left: 780px;
+  width: 273px;
+}
+
+.bmi-bottom-large-banner {
+  position: absolute;
+  top: 650px;
+  left: 80px;
+  width: 1000px;
+  height: 78px;
+  border-radius: 8.056px;
+  background: #ed4b00;
+}
+
+.bmi-bottom-large-plus {
+  position: absolute;
+  top: 661px;
+  left: 100px;
+  display: block;
+}
+
+.bmi-bottom-large-banner-text {
+  position: absolute;
+  top: 670px;
+  left: 171px;
+  width: 856.306px;
+  color: #ffffff;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 16.223px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.487px;
+  margin: 0;
+}
+
+.bmi-bottom-large-cta {
+  position: absolute;
+  top: 770px;
+  left: 80px;
+  width: 1000px;
+  height: 54px;
+  border-radius: 6.489px;
+  background: #002d68;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 15.306px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 140%;
+  letter-spacing: -0.306px;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.bmi-bottom-final-container {
+  position: relative;
+  width: 1160px;
+  height: 440px;
+  max-width: 100%;
+}
+
+.bmi-bottom-final-title {
+  position: absolute;
+  top: 60px;
+  left: 80px;
+  width: 520px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 30.611px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.918px;
+  margin: 0;
+}
+
+.bmi-bottom-final-text {
+  position: absolute;
+  top: 107px;
+  left: 80px;
+  width: 960px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 13.694px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 121%;
+  letter-spacing: -0.411px;
+  margin: 0;
+}
+
+.bmi-bottom-final-text .bmi-accent {
+  color: var(--bmi-accent);
+}
+
+.bmi-bottom-final-banner {
+  position: absolute;
+  top: 145px;
+  left: 80px;
+  width: 1000px;
+  height: 78px;
+  border-radius: 8.056px;
+  background: #ed4b00;
+}
+
+.bmi-bottom-final-plus {
+  position: absolute;
+  top: 156px;
+  left: 100px;
+  display: block;
+}
+
+.bmi-bottom-final-banner-text {
+  position: absolute;
+  top: 164px;
+  left: 170px;
+  width: 911px;
+  color: #ffffff;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 16.223px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.487px;
+  margin: 0;
+}
+
+.bmi-bottom-final-subtitle {
+  position: absolute;
+  top: 243px;
+  left: 80px;
+  width: 700px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 16.223px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.487px;
+  margin: 0;
+}
+
+.bmi-bottom-final-range {
+  position: absolute;
+  top: 284px;
+  left: 505px;
+  width: 150px;
+  color: #002d68;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 30.611px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.918px;
+  margin: 0;
+}
+
+.bmi-bottom-final-range-box {
+  position: absolute;
+  top: 331px;
+  left: 80px;
+  width: 1000px;
+  height: 49px;
+  border-radius: 8.056px;
+  background: var(--1, #feeee9);
+}
+
+.bmi-bottom-final-ok {
+  position: absolute;
+  top: 346px;
+  left: 510px;
+  display: block;
+}
+
+.bmi-bottom-final-range-label {
+  position: absolute;
+  top: 347px;
+  left: 533px;
+  width: 118px;
+  color: #ed4b00;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 13.694px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 121%;
+  letter-spacing: -0.411px;
+  margin: 0;
+}
+
+.bmi-bottom-last-container {
+  position: relative;
+  width: 1160px;
+  height: 501px;
+  max-width: 100%;
+}
+
+.bmi-bottom-last-title {
+  position: absolute;
+  top: 60px;
+  left: 80px;
+  width: 580px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 30.611px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.918px;
+  margin: 0;
+}
+
+.bmi-bottom-last-box {
+  position: absolute;
+  top: 118px;
+  left: 80px;
+  width: 1000px;
+  height: 329px;
+  border-radius: 8.056px;
+  background: var(--1, #feeee9);
+}
+
+.bmi-bottom-last-bar {
+  position: absolute;
+  top: 133.5px;
+  left: 96.5px;
+  width: 969px;
+  height: 37px;
+  border-radius: 4.028px;
+  background: #002d68;
+}
+
+.bmi-bottom-last-head {
+  position: absolute;
+  top: 145px;
+  left: 113px;
+  color: #ffffff;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 12.329px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 121%;
+  letter-spacing: -0.37px;
+}
+
+.bmi-bottom-last-head--right {
+  left: 498px;
+}
+
+.bmi-bottom-last-cell {
+  position: absolute;
+  top: 187px;
+  left: 112.5px;
+  color: #333;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 12.329px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 121%;
+  letter-spacing: -0.37px;
+}
+
+.bmi-bottom-last-cell--desc {
+  left: 498px;
+}
+
+.bmi-bottom-last-cell--desc-second {
+  top: 224.5px;
+}
+
+.bmi-bottom-last-cell--desc-third {
+  top: 261.5px;
+}
+
+.bmi-bottom-last-cell--desc-fourth {
+  top: 299px;
+}
+
+.bmi-bottom-last-cell--desc-fifth {
+  top: 336.5px;
+}
+
+.bmi-bottom-last-cell--desc-sixth {
+  top: 374px;
+}
+
+.bmi-bottom-last-cell--desc-seventh {
+  top: 410.5px;
+}
+
+.bmi-bottom-last-cell--second {
+  top: 224.5px;
+}
+
+.bmi-bottom-last-cell--third {
+  top: 261.5px;
+}
+
+.bmi-bottom-last-cell--fourth {
+  top: 299px;
+}
+
+.bmi-bottom-last-cell--fifth {
+  top: 336.5px;
+}
+
+.bmi-bottom-last-cell--sixth {
+  top: 374px;
+}
+
+.bmi-bottom-last-cell--seventh {
+  top: 410.5px;
+}
+
+.bmi-bottom-last-row {
+  position: absolute;
+  top: 180.5px;
+  left: 96.5px;
+  width: 969px;
+  height: 28px;
+  border-radius: 4.028px;
+}
+
+.bmi-bottom-last-row--blue {
+  background: #e9f2fa;
+}
+
+.bmi-bottom-last-row--second {
+  top: 218px;
+}
+
+.bmi-bottom-last-row--third {
+  top: 255px;
+}
+
+.bmi-bottom-last-row--fourth {
+  top: 292.5px;
+}
+
+.bmi-bottom-last-row--fifth {
+  top: 330px;
+}
+
+.bmi-bottom-last-row--sixth {
+  top: 367.5px;
+}
+
+.bmi-bottom-last-row--seventh {
+  top: 404px;
+}
+
+.bmi-bottom-last-row--green {
+  background: #e7f6e1;
+}
+
+.bmi-bottom-last-row--yellow {
+  background: #fef1d8;
+}
+
+.bmi-bottom-last-row--red {
+  background: #fde4dd;
+}
+
+.bmi-bottom-extra-large-container {
+  position: relative;
+  width: 1160px;
+  height: 562px;
+  max-width: 100%;
+}
+
+.bmi-bottom-extra-large-title {
+  position: absolute;
+  top: 60px;
+  left: 80px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 30.611px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.918px;
+  margin: 0;
+}
+
+.bmi-bottom-extra-large-title--second {
+  top: 350px;
+}
+
+.bmi-bottom-extra-large-text {
+  position: absolute;
+  top: 107px;
+  left: 80px;
+  width: 961.833px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 13.694px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 121%;
+  letter-spacing: -0.411px;
+  margin: 0;
+}
+
+.bmi-bottom-extra-large-text--second {
+  top: 396px;
+}
+
+.bmi-bottom-extra-large-banner {
+  position: absolute;
+  top: 450px;
+  left: 80px;
+  width: 1001px;
+  height: 52px;
+  border-radius: 8.056px;
+  background: #ed4b00;
+}
+
+.bmi-bottom-extra-large-mark {
+  position: absolute;
+  top: 457px;
+  left: 99px;
+  color: #ffffff;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 30.611px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.918px;
+}
+
+.bmi-bottom-extra-large-banner-text {
+  position: absolute;
+  top: 466px;
+  left: 125px;
+  color: #ffffff;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 16.223px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.487px;
+  margin: 0;
+}
+
+.bmi-bottom-short-container {
+  position: relative;
+  width: 1160px;
+  height: 235px;
+  max-width: 100%;
+}
+
+.bmi-bottom-short-title {
+  position: absolute;
+  top: 60px;
+  left: 80px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 30.611px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.918px;
+  margin: 0;
+}
+
+.bmi-bottom-short-text {
+  position: absolute;
+  top: 107px;
+  left: 80px;
+  width: 1000px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 13.694px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 121%;
+  letter-spacing: -0.411px;
+  margin: 0;
+}
+
+.bmi-bottom-short-text .bmi-accent {
+  color: var(--bmi-accent);
+}
+
+.bmi-bottom-tall-container {
+  position: relative;
+  width: 1160px;
+  height: 780px;
+  max-width: 100%;
+}
+
+.bmi-bottom-tall-title {
+  position: absolute;
+  top: 60px;
+  left: 80px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 30.611px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.918px;
+  margin: 0;
+}
+
+.bmi-bottom-tall-subtitle {
+  position: absolute;
+  top: 107px;
+  left: 80px;
+  color: #000;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 16.223px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.487px;
+  margin: 0;
+}
+
+.bmi-bottom-tall-image {
+  position: absolute;
+  top: 147px;
+  left: 80px;
+  border-radius: 10px;
+  display: block;
+}
+
+.bmi-bottom-tall-image--second {
+  left: 491px;
+}
+
+.bmi-bottom-tall-image--third {
+  top: 418px;
+  left: 80px;
+}
+
+.bmi-bottom-tall-image--fourth {
+  top: 418px;
+  left: 760px;
+}
+
+.bmi-bottom-tall-overlay {
+  position: absolute;
+  top: 303px;
+  left: 100px;
+  width: 351px;
+  height: 72px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.8);
+  transition: background-color 0.2s ease;
+}
+
+.bmi-bottom-tall-overlay--second {
+  top: 573px;
+  width: 618px;
+}
+
+.bmi-bottom-tall-overlay--third {
+  top: 304px;
+  left: 511px;
+  width: 548px;
+}
+
+.bmi-bottom-tall-overlay--fourth {
+  top: 573px;
+  left: 780px;
+  width: 280px;
+}
+
+.bmi-bottom-tall .bmi-bottom-tall-overlay,
+.bmi-bottom-tall .bmi-bottom-tall-overlay--second,
+.bmi-bottom-tall .bmi-bottom-tall-overlay--third,
+.bmi-bottom-tall .bmi-bottom-tall-overlay--fourth {
+  transition: background-color 0.2s ease;
+}
+
+.bmi-bottom-tall .bmi-bottom-tall-overlay:hover,
+.bmi-bottom-tall .bmi-bottom-tall-overlay--second:hover,
+.bmi-bottom-tall .bmi-bottom-tall-overlay--third:hover,
+.bmi-bottom-tall .bmi-bottom-tall-overlay--fourth:hover {
+  background-color: #ED4B00CC;
+}
+
+.bmi-bottom-tall-item-title {
+  position: absolute;
+  color: #333;
+  font-family: "Inter", "Arial", sans-serif;
+  font-size: 16.223px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 121%;
+  letter-spacing: -0.487px;
+  z-index: 3;
+  margin: 0;
+  transition: color 0.2s ease;
+}
