@@ -141,7 +141,7 @@ $APPLICATION->SetPageProperty("title", "Индекс массы тела — р�
             </div>
         </section>
 
-        <section class="bmi-bottom-extra">
+        <section class="bmi-bottom-extra m-hidden">
             <div class="bmi-bottom-extra-container">
                 <h2 class="bmi-bottom-extra-title">Как рассчитывается индекс массы тела</h2>
                 <p class="bmi-bottom-extra-text"><span class="bmi-accent">Расчет ИМТ</span> выполняется по следующей формуле:</p>
@@ -154,7 +154,7 @@ $APPLICATION->SetPageProperty("title", "Индекс массы тела — р�
             </div>
         </section>
 
-        <section class="bmi-bottom-large">
+        <section class="bmi-bottom-large m-hidden">
             <div class="bmi-bottom-large-container">
                 <h2 class="bmi-bottom-large-title">Для чего нужен расчет ИМТ</h2>
                 <p class="bmi-bottom-large-text">Калькулятор индекса массы тела позволяет:</p>
@@ -177,7 +177,7 @@ $APPLICATION->SetPageProperty("title", "Индекс массы тела — р�
             </div>
         </section>
 
-        <section class="bmi-bottom-final">
+        <section class="bmi-bottom-final m-hidden">
             <div class="bmi-bottom-final-container">
                 <h2 class="bmi-bottom-final-title">Норма ИМТ для мужчин и женщин</h2>
                 <p class="bmi-bottom-final-text">
@@ -194,7 +194,7 @@ $APPLICATION->SetPageProperty("title", "Индекс массы тела — р�
             </div>
         </section>
 
-        <section class="bmi-bottom-last">
+        <section class="bmi-bottom-last m-hidden">
             <div class="bmi-bottom-last-container">
                 <h2 class="bmi-bottom-last-title">Таблица ИМТ и расшифровка значений</h2>
                 <div class="bmi-bottom-last-box"></div>
@@ -225,7 +225,7 @@ $APPLICATION->SetPageProperty("title", "Индекс массы тела — р�
             </div>
         </section>
 
-        <section class="bmi-bottom-extra-large">
+        <section class="bmi-bottom-extra-large m-hidden">
             <div class="bmi-bottom-extra-large-container">
                 <h2 class="bmi-bottom-extra-large-title">Особенности ИМТ у мужчин</h2>
                 <p class="bmi-bottom-extra-large-text"><span class="bmi-accent">У мужчин,</span> как правило, <span class="bmi-accent">выше процент мышечной массы,</span> поэтому индекс массы тела может находиться на верхней границе нормы или слегка превышать её без признаков ожирения.</p>
@@ -247,7 +247,7 @@ $APPLICATION->SetPageProperty("title", "Индекс массы тела — р�
             </div>
         </section>
 
-        <section class="bmi-bottom-short">
+        <section class="bmi-bottom-short m-hidden">
             <div class="bmi-bottom-short-container">
                 <h2 class="bmi-bottom-short-title">Насколько точен индекс массы тела?</h2>
                 <p class="bmi-bottom-short-text">
@@ -258,7 +258,7 @@ $APPLICATION->SetPageProperty("title", "Индекс массы тела — р�
             </div>
         </section>
 
-        <section class="bmi-bottom-tall">
+        <section class="bmi-bottom-tall m-hidden">
             <div class="bmi-bottom-tall-container">
                 <h2 class="bmi-bottom-tall-title">Кому особенно полезен калькулятор ИМТ</h2>
                 <h3 class="bmi-bottom-tall-subtitle">Расчет индекса массы тела будет полезен:</h3>

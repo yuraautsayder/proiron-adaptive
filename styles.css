@@ -1,3 +1,13 @@
+html {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
 .bmi-page {
   --bmi-accent: #ed4b00;
   --bmi-soft: #feeee9;
@@ -10,7 +20,7 @@
   --bmi-red: #fde4dd;
   background: #ffffff;
   padding: 0;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   color: var(--bmi-text);
 }
 
@@ -184,7 +194,7 @@
 }
 
 .bmi-info-list li::before {
-  content: "";
+  content: '';
   position: absolute;
   left: 0;
   top: 6px;
@@ -356,7 +366,7 @@
   left: 80px;
   width: 612.222px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 30.611px;
   font-style: normal;
   font-weight: 600;
@@ -371,7 +381,7 @@
   left: 80px;
   width: 1000px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 13.694px;
   font-style: normal;
   font-weight: 500;
@@ -400,7 +410,7 @@
   border: none;
   color: #ffffff;
   text-align: center;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 15.306px;
   font-style: normal;
   font-weight: 700;
@@ -424,7 +434,7 @@
   left: 80px;
   width: 612.222px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 30.611px;
   font-style: normal;
   font-weight: 600;
@@ -439,7 +449,7 @@
   left: 80px;
   width: 329px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 13.694px;
   font-style: normal;
   font-weight: 500;
@@ -474,7 +484,7 @@
   top: 160px;
   left: 472px;
   color: #ed4b00;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 30.611px;
   font-style: normal;
   font-weight: 600;
@@ -487,7 +497,7 @@
   top: 170px;
   left: 567px;
   color: #ed4b00;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 16.223px;
   font-style: normal;
   font-weight: 600;
@@ -501,7 +511,7 @@
   left: 80px;
   width: 994.861px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 13.694px;
   font-style: normal;
   font-weight: 500;
@@ -527,7 +537,7 @@
   left: 80px;
   width: 420px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 30.611px;
   font-style: normal;
   font-weight: 600;
@@ -541,7 +551,7 @@
   top: 107px;
   left: 80px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 13.694px;
   font-style: normal;
   font-weight: 500;
@@ -586,7 +596,7 @@
   left: 100px;
   width: 199.778px;
   color: #333;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 16.223px;
   font-style: normal;
   font-weight: 600;
@@ -646,7 +656,7 @@
   left: 171px;
   width: 856.306px;
   color: #ffffff;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 16.223px;
   font-style: normal;
   font-weight: 600;
@@ -667,7 +677,7 @@
   align-items: center;
   justify-content: center;
   color: #ffffff;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 15.306px;
   font-style: normal;
   font-weight: 700;
@@ -690,7 +700,7 @@
   left: 80px;
   width: 520px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 30.611px;
   font-style: normal;
   font-weight: 600;
@@ -705,7 +715,7 @@
   left: 80px;
   width: 960px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 13.694px;
   font-style: normal;
   font-weight: 500;
@@ -741,7 +751,7 @@
   left: 170px;
   width: 911px;
   color: #ffffff;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 16.223px;
   font-style: normal;
   font-weight: 600;
@@ -756,7 +766,7 @@
   left: 80px;
   width: 700px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 16.223px;
   font-style: normal;
   font-weight: 600;
@@ -771,7 +781,7 @@
   left: 505px;
   width: 150px;
   color: #002d68;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 30.611px;
   font-style: normal;
   font-weight: 600;
@@ -803,7 +813,7 @@
   left: 533px;
   width: 118px;
   color: #ed4b00;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 13.694px;
   font-style: normal;
   font-weight: 500;
@@ -825,7 +835,7 @@
   left: 80px;
   width: 580px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 30.611px;
   font-style: normal;
   font-weight: 600;
@@ -859,7 +869,7 @@
   top: 145px;
   left: 113px;
   color: #ffffff;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 12.329px;
   font-style: normal;
   font-weight: 500;
@@ -876,7 +886,7 @@
   top: 187px;
   left: 112.5px;
   color: #333;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 12.329px;
   font-style: normal;
   font-weight: 500;
@@ -997,7 +1007,7 @@
   top: 60px;
   left: 80px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 30.611px;
   font-style: normal;
   font-weight: 600;
@@ -1016,7 +1026,7 @@
   left: 80px;
   width: 961.833px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 13.694px;
   font-style: normal;
   font-weight: 500;
@@ -1044,7 +1054,7 @@
   top: 457px;
   left: 99px;
   color: #ffffff;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 30.611px;
   font-style: normal;
   font-weight: 600;
@@ -1057,7 +1067,7 @@
   top: 466px;
   left: 125px;
   color: #ffffff;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 16.223px;
   font-style: normal;
   font-weight: 600;
@@ -1078,7 +1088,7 @@
   top: 60px;
   left: 80px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 30.611px;
   font-style: normal;
   font-weight: 600;
@@ -1093,7 +1103,7 @@
   left: 80px;
   width: 1000px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 13.694px;
   font-style: normal;
   font-weight: 500;
@@ -1118,7 +1128,7 @@
   top: 60px;
   left: 80px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 30.611px;
   font-style: normal;
   font-weight: 600;
@@ -1132,7 +1142,7 @@
   top: 107px;
   left: 80px;
   color: #000;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 16.223px;
   font-style: normal;
   font-weight: 600;
@@ -1202,13 +1212,13 @@
 .bmi-bottom-tall .bmi-bottom-tall-overlay--second:hover,
 .bmi-bottom-tall .bmi-bottom-tall-overlay--third:hover,
 .bmi-bottom-tall .bmi-bottom-tall-overlay--fourth:hover {
-  background-color: #ED4B00CC;
+  background-color: #ed4b00cc;
 }
 
 .bmi-bottom-tall-item-title {
   position: absolute;
   color: #333;
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: 'Inter', 'Arial', sans-serif;
   font-size: 16.223px;
   font-style: normal;
   font-weight: 600;
@@ -1217,4 +1227,163 @@
   z-index: 3;
   margin: 0;
   transition: color 0.2s ease;
+}
+
+.bmi-tools-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 459px);
+  gap: 16px 51px;
+  margin-left: -10px;
+}
+
+.bmi-tool-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bmi-accent);
+  color: #ffffff;
+  text-decoration: none;
+  height: 48px;
+  width: 459px;
+  border-radius: 22.3258px;
+  font-weight: 700;
+  font-size: 12.59px;
+  letter-spacing: -0.13px;
+  padding: 11.1629px 33.4887px;
+  text-align: center;
+  box-sizing: border-box;
+  gap: 11.1629px;
+}
+
+.bmi-tool-arrow {
+  position: absolute;
+  right: -33px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+}
+
+/* for adaptive */
+
+@media screen and (max-width: 1000px) {
+  .m-hidden {
+    display: none;
+  }
+
+  .container {
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+
+  .bmi-layout,
+  .bmi-results,
+  .bmi-btn,
+  .bmi-info-card,
+  .bmi-hero p,
+  .bmi-hero h1 {
+    width: 100%;
+  }
+
+  .bmi-info-card,
+  .bmi-hero h1 {
+    height: auto;
+  }
+
+  .bmi-layout {
+    grid-template-columns: 0;
+    grid-template-rows: auto;
+    row-gap: 20px;
+  }
+
+  .bmi-results {
+    height: 100%;
+    padding: 10px 15px;
+  }
+
+  .bmi-form-grid {
+    grid-template-columns: repeat(2, auto);
+    gap: 10px;
+  }
+
+  .bmi-tool-link {
+    width: 100%;
+  }
+
+  .bmi-tools h3 {
+    margin-bottom: 20px;
+  }
+
+  .bmi-tools-grid {
+    grid-template-columns: unset;
+    grid-template-rows: auto;
+    margin-left: 0;
+    max-width: calc(100% - 33px);
+  }
+
+  .bmi-tools {
+    width: 100%;
+  }
+
+  .bmi-layout {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .bmi-left {
+    display: contents;
+  }
+
+  .bmi-hero {
+    order: 1;
+  }
+
+  .bmi-info-card {
+    order: 2;
+  }
+
+  .bmi-form-card {
+    order: 3;
+    width: 100%;
+  }
+
+  .bmi-hero p {
+    margin-bottom: 0;
+    height: auto;
+  }
+
+  .bmi-table-row,
+  .bmi-table-head {
+    height: auto;
+  }
+
+  .bmi-results-table > div {
+    min-height: 52px;
+    padding: 8px 17px 8px 23px;
+  }
+
+  .bmi-table-head,
+  .bmi-table-row {
+    grid-template-columns: 40% 1fr;
+    grid-column-gap: 10px;
+  }
+
+  .bmi-results-card {
+    padding: 0;
+    width: 100%;
+  }
+
+  .bmi-results-main {
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 5px;
+  }
+  .bmi-results-card {
+    background: var(--bmi-soft);
+  }
+
+  .bmi-input-pill {
+    height: 40px;
+  }
 }
